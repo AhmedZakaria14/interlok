@@ -2,7 +2,7 @@ import Image from 'next/image';
 import PageIntro from '@/components/PageIntro';
 import {COMPANY_NAME, CONTACT_INFO, imagePath} from '@/lib/constants';
 
-export const metadata={title:`عن ${COMPANY_NAME} | تنفيذ الحدائق والمتنزهات والإنترلوك`};
+export const metadata={title:`عن ${COMPANY_NAME} | تنفيذ الحدائق والمتنزهات والإنترلوك`, alternates: { canonical: '/about' }};
 
 export default function Page(){
   return (

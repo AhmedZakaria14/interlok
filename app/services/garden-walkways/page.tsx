@@ -1,4 +1,9 @@
 import ServiceDetailView from '@/components/ServiceDetailView';
 import {SERVICES} from '@/lib/constants';
-export const metadata={title:SERVICES.find(s=>s.slug==='garden-walkways')!.title};
+const service = SERVICES.find(service => service.slug === 'garden-walkways')!;
+export const metadata = {
+  title: service.title,
+  description: service.description,
+  alternates: { canonical: '/services/garden-walkways' },
+};
 export default function Page(){return <ServiceDetailView slug="garden-walkways"/>}
