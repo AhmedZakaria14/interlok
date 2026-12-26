@@ -19,6 +19,7 @@ const jsonLd = {
 };
 
 export const metadata:Metadata={
+  verification: { google: 'f20V2WYu4oUiHqkEHNE1r_mTrm67TEFlf8oV7pT5rJs' },
   ...(siteUrl?{metadataBase:new URL(siteUrl)}:{}),
   title:{default:'شركة الأنس | الإنترلوك والبلدورة وتنسيق الحدائق والمتنزهات',template:'%s | شركة الأنس'},
   description:'شركة الأنس لتركيب الإنترلوك والبلدورات للساحات والمواقف، وتنفيذ وتنسيق الحدائق والمتنزهات الكبرى، ممرات المشي وشبكات الري والمسطحات الخضراء. جاهزون للتعاون مع المقاولين والشركات: 0546269247.',
